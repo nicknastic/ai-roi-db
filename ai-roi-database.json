@@ -11186,6 +11186,432 @@
       "date_added": "2026-11-27",
       "has_hard_numbers": true,
       "confidence": "high"
+    },
+    {
+      "id": "fc80bd44c750",
+      "company": "Armanino",
+      "industry": "Professional Services",
+      "business_function": "IT & Engineering / Software Development",
+      "use_case": "AI App Factory on Microsoft Foundry for building internal and client AI applications (memo drafting, requirements mining, RFP generation)",
+      "ai_technology": "Microsoft Foundry + GitHub Copilot",
+      "roi_outcome": "Cut production time for net-new AI applications by 89% and version revision cycles by 90%",
+      "roi_metrics": [
+        "89% less production time for new AI apps",
+        "90% fewer version revision cycles"
+      ],
+      "sources": [
+        {
+          "source_org": "Microsoft",
+          "source_url": "https://www.microsoft.com/en/customers/story/27624-armanino-advisory-microsoft-foundry",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "0e1e41f429fe",
+      "company": "Slovenske Elektrarne",
+      "industry": "Energy & Utilities",
+      "business_function": "Knowledge Management",
+      "use_case": "AI agents and company-wide chatbot over technical/regulatory documentation, ERP and plant data; automated document processing",
+      "ai_technology": "Microsoft Foundry agents + Azure Vision",
+      "roi_outcome": "Saved 2,100+ workdays annually (about 1,800 in documentation, 340 in quality-plan processing); chatbot used by 1,200+ employees monthly",
+      "roi_metrics": [
+        "2,100+ workdays saved annually",
+        "1,800 workdays saved on documentation in 2025",
+        "340 workdays saved on quality plans",
+        "1,200+ monthly users"
+      ],
+      "sources": [
+        {
+          "source_org": "Microsoft",
+          "source_url": "https://www.microsoft.com/en/customers/story/26619-slovenske-elektrarne-microsoft-foundry",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "95b7d41156a0",
+      "company": "Baringa",
+      "industry": "Professional Services",
+      "business_function": "Knowledge Management",
+      "use_case": "Baringa Labs internal gen AI platform for document drafting and knowledge-base retrieval",
+      "ai_technology": "Azure AI Foundry + Azure OpenAI + Azure AI Search (RAG)",
+      "roi_outcome": "Document drafting 50% faster, saving up to three days per document",
+      "roi_metrics": [
+        "50% faster document drafting",
+        "up to 3 days saved per document"
+      ],
+      "sources": [
+        {
+          "source_org": "Microsoft",
+          "source_url": "https://www.microsoft.com/en/customers/story/25259-baringa-azure",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "c853a86e3c10",
+      "company": "inRiver",
+      "industry": "Technology & Software",
+      "business_function": "Marketing",
+      "use_case": "AI agents in PIM platform translating, generating and compliance-checking product content",
+      "ai_technology": "Microsoft Foundry + Azure OpenAI agents",
+      "roi_outcome": "Product content workflows up to 50% faster, time-to-market 30% faster, compliance issues down 21%",
+      "roi_metrics": [
+        "up to 50% faster content workflows",
+        "30% faster time-to-market",
+        "21% fewer compliance issues"
+      ],
+      "sources": [
+        {
+          "source_org": "Microsoft",
+          "source_url": "https://www.microsoft.com/en/customers/story/26369-inriver-azure",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "bf3b45c88dd3",
+      "company": "Fujitsu",
+      "industry": "Technology & Software",
+      "business_function": "Sales",
+      "use_case": "AI agent automating sales proposal creation from multiple internal data sources",
+      "ai_technology": "Azure AI Agent Service + Semantic Kernel multi-agent",
+      "roi_outcome": "Sales proposal creation 67% more productive",
+      "roi_metrics": [
+        "67% productivity gain in proposal creation",
+        "~38,000 users of Fujitsu AI tools"
+      ],
+      "sources": [
+        {
+          "source_org": "Microsoft",
+          "source_url": "https://www.microsoft.com/en/customers/story/21885-fujitsu-azure-ai-foundry",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "cdb0d9e71557",
+      "company": "Sumitomo Life",
+      "industry": "Insurance",
+      "business_function": "Knowledge Management",
+      "use_case": "ChatGPT Enterprise for research, proposal preparation, investment risk-analysis code and finance analysis",
+      "ai_technology": "ChatGPT Enterprise (deep research, Projects)",
+      "roi_outcome": "Overall estimated ROI of 203% (524% for heaviest users), based on employee-reported time savings; 80%+ weekly usage",
+      "roi_metrics": [
+        "203% overall estimated ROI",
+        "524% estimated ROI for 101+ uses/month",
+        "80%+ weekly usage"
+      ],
+      "sources": [
+        {
+          "source_org": "OpenAI",
+          "source_url": "https://openai.com/business/customer-stories/sumitomo-life/",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "339181ea6310",
+      "company": "ENEOS Materials",
+      "industry": "Manufacturing",
+      "business_function": "Knowledge Management",
+      "use_case": "ChatGPT Enterprise with deep research and custom GPTs for technical investigations, plant design corrosion checks and HR analysis",
+      "ai_technology": "ChatGPT Enterprise + custom GPTs",
+      "roi_outcome": "HR data aggregation and analysis time cut ~90%; 1-2 hour tasks now take 20 seconds; 90%+ weekly usage",
+      "roi_metrics": [
+        "90% reduction in HR data aggregation time",
+        "1-2 hours to 20 seconds",
+        "90%+ weekly usage",
+        "1,000+ custom GPTs"
+      ],
+      "sources": [
+        {
+          "source_org": "OpenAI",
+          "source_url": "https://openai.com/index/eneos-materials/",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "f5f92f089291",
+      "company": "EXL",
+      "industry": "Insurance",
+      "business_function": "Fraud & Risk",
+      "use_case": "Generative AI underwriting assistant that processes and evaluates underwriting documents for insurers",
+      "ai_technology": "Amazon Bedrock + Claude 3 Sonnet (RAG)",
+      "roi_outcome": "Cuts underwriting costs by up to 80% and processing from days to hours; built in 60 days",
+      "roi_metrics": [
+        "up to 80% underwriting cost reduction",
+        "days to hours processing",
+        "60 days to build"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/exl-case-study/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "b816535b8abd",
+      "company": "Cashfree Payments",
+      "industry": "Financial Services",
+      "business_function": "Customer Service",
+      "use_case": "Generative AI drafting support email responses and automating merchant onboarding checks",
+      "ai_technology": "Amazon Bedrock batch inference + Claude 3",
+      "roi_outcome": "Support tickets resolved 70% faster; merchant onboarding from >24 hours to 10 minutes; gen AI costs down ~50%",
+      "roi_metrics": [
+        "70% faster ticket resolution",
+        "onboarding >24h to 10 min",
+        "50% lower gen AI costs"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/cashfree-case-study/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "9fa09fdf3ebf",
+      "company": "WPS Software",
+      "industry": "Technology & Software",
+      "business_function": "R&D / Product",
+      "use_case": "WPS AI smart-office assistant embedded in WPS Office (writing, polishing, slide generation)",
+      "ai_technology": "Amazon Bedrock + Claude 3",
+      "roi_outcome": "30% higher R&D efficiency, 35% lower operational costs, deployment lead time cut by one-third",
+      "roi_metrics": [
+        "30% R&D efficiency gain",
+        "35% operational cost reduction",
+        "1/3 faster deployment",
+        "200M+ overseas users"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/wps/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "8bb1299634b4",
+      "company": "Prime Focus Technologies",
+      "industry": "Media & Entertainment",
+      "business_function": "Supply Chain & Operations",
+      "use_case": "Multi-agent system for content localization (subtitling, translation, transcripts)",
+      "ai_technology": "Amazon Bedrock + Claude + LangGraph agents",
+      "roi_outcome": "Customers reduced content localization costs 20-30% and turnaround 30-40%",
+      "roi_metrics": [
+        "20-30% localization cost reduction",
+        "30-40% faster localization turnaround"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/prime-focus-case-study/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "d11031a84694",
+      "company": "BigGo",
+      "industry": "Retail & E-commerce",
+      "business_function": "Marketing",
+      "use_case": "Generative AI product description generator from images and multilingual news generation",
+      "ai_technology": "Amazon Bedrock + Claude 3.5 Sonnet",
+      "roi_outcome": "Product listing creation time cut 80%, development costs halved, news output doubled, 50% higher site engagement",
+      "roi_metrics": [
+        "80% less time creating product listings",
+        "50% lower development costs",
+        "2x news content",
+        "50% increase in user engagement"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/biggo/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "ba4630844451",
+      "company": "Kogan.com",
+      "industry": "Retail & E-commerce",
+      "business_function": "Customer Service",
+      "use_case": "Agentforce service agent for order management, TV returns, recommendations and troubleshooting",
+      "ai_technology": "Salesforce Agentforce + Agent Script",
+      "roi_outcome": "Agent handles ~50% of inquiry volume (~5,000 cases/month automated); true resolution rose from 6% to ~20%; 10% drop in servicing costs alongside 20% sales growth",
+      "roi_metrics": [
+        "~50% of inquiry volume handled",
+        "5,000 cases/month automated",
+        "true resolution 6% to 20%",
+        "10% lower servicing costs"
+      ],
+      "sources": [
+        {
+          "source_org": "Salesforce",
+          "source_url": "https://www.salesforce.com/blog/kogan-agentforce/",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "86b543d9c46d",
+      "company": "Trustpilot",
+      "industry": "Technology & Software",
+      "business_function": "Customer Service",
+      "use_case": "Agentforce agent 'Sam' as first point of contact on Help Center and B2B portal, escalating with case summaries",
+      "ai_technology": "Salesforce Agentforce + Data 360",
+      "roi_outcome": "Support backlog cut 99% in six months; 45% lower handle time on escalated cases; 28% deflection; live in 8 weeks",
+      "roi_metrics": [
+        "99% backlog reduction",
+        "45% lower AHT on escalations",
+        "28% deflection rate",
+        "8 weeks to live"
+      ],
+      "sources": [
+        {
+          "source_org": "Salesforce",
+          "source_url": "https://www.salesforce.com/customer-stories/trustpilot/agentic-support/",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "9265d249905b",
+      "company": "Workday",
+      "industry": "Technology & Software",
+      "business_function": "Human Resources",
+      "use_case": "Paradox candidate experience agent automating recruiter and hiring-manager interview scheduling",
+      "ai_technology": "Workday Paradox conversational AI agent",
+      "roi_outcome": "12,000 recruiter hours saved annually; time-to-schedule down 92%, time-to-interview down 60%",
+      "roi_metrics": [
+        "12,000 hours saved annually",
+        "92% faster scheduling",
+        "60% faster time-to-interview"
+      ],
+      "sources": [
+        {
+          "source_org": "Workday",
+          "source_url": "https://www.workday.com/en-us/customer-stories/q-z/workday-saves-thousands-hours-annually-conversational-ai.html",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "23638408f623",
+      "company": "7-Eleven",
+      "industry": "Retail & E-commerce",
+      "business_function": "Human Resources",
+      "use_case": "Conversational AI agent 'Rita' screening candidates, answering FAQs and scheduling store interviews",
+      "ai_technology": "Workday Conversational ATS / Paradox AI agent",
+      "roi_outcome": "2M+ hours saved annually; 85% of applicants scheduled in under an hour; time-to-hire cut by 7 days",
+      "roi_metrics": [
+        "2M+ hours saved annually",
+        "85% scheduled in <1 hour",
+        "7-day time-to-hire reduction",
+        "1.5M questions answered annually"
+      ],
+      "sources": [
+        {
+          "source_org": "Workday",
+          "source_url": "https://www.workday.com/en-us/customer-stories/a-h/7-eleven-streamlines-hiring-conversational-ai.html",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "b749d0cffc5f",
+      "company": "Deutsche Telekom",
+      "industry": "Telecom",
+      "business_function": "Network Operations",
+      "use_case": "RAN Guardian multi-agent system monitoring mobile network performance and autonomously correcting anomalies",
+      "ai_technology": "Gemini 2.5 multi-agent system on Google Cloud",
+      "roi_outcome": "Network analysis processes that took roughly an hour now completed within a few minutes",
+      "roi_metrics": [
+        "~1 hour to a few minutes"
+      ],
+      "sources": [
+        {
+          "source_org": "Deutsche Telekom (with Google Cloud)",
+          "source_url": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/deutsche-telekom-ai-agents-for-mobile-network",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-05",
+      "has_hard_numbers": true,
+      "confidence": "high"
     }
   ]
 }
