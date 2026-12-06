@@ -11612,6 +11612,279 @@
       "date_added": "2026-12-05",
       "has_hard_numbers": true,
       "confidence": "high"
+    },
+    {
+      "id": "6d063a409d5d",
+      "company": "Salesforce",
+      "industry": "Technology & Software",
+      "business_function": "IT & Engineering / Software Development",
+      "use_case": "Claude Code as primary engineering agent across Salesforce development, including a Claude-based rule framework for large API migrations",
+      "ai_technology": "Anthropic Claude Code / Claude Enterprise",
+      "roi_outcome": "Effective output per developer up 151% year over year (PRs merged per developer +79%); one team migrated 33 API endpoints in 13 days vs an estimated 231 person-days; incidents fell 5% as PR volume rose",
+      "roi_metrics": [
+        "+151% effective output per developer YoY",
+        "+79% PRs merged per developer",
+        "18x faster API migration (231 est. person-days in 13 days)",
+        "5% fewer incidents"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/salesforce",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "c96e86df0a32",
+      "company": "YoungWilliams",
+      "industry": "Public Sector & Government",
+      "business_function": "Customer Service",
+      "use_case": "Priya, a citizen-facing AI agent answering child support, SNAP and Summer EBT inquiries and assisting call-center reps with case summaries",
+      "ai_technology": "Azure AI Foundry Agent Service with Azure OpenAI and Azure AI Search",
+      "roi_outcome": "Initial response time cut from almost 4 minutes to about 3 seconds; 45% more empathetic interactions and 41% higher customer satisfaction vs human reps in evaluations",
+      "roi_metrics": [
+        "99% faster responses (3.95 min to 3 sec)",
+        "41% higher customer satisfaction",
+        "45% more empathetic interactions"
+      ],
+      "sources": [
+        {
+          "source_org": "Microsoft",
+          "source_url": "https://www.microsoft.com/en/customers/story/23958-young-williams-azure-ai-agent-service",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "9393119f01e6",
+      "company": "Genpact",
+      "industry": "Professional Services",
+      "business_function": "Human Resources",
+      "use_case": "Generative AI app validating employee background-check reports against up to 20 client criteria for internal audits",
+      "ai_technology": "Amazon Bedrock (Anthropic Claude 2)",
+      "roi_outcome": "Manual verifications cut by up to 90%, background-check report time halved from 5 to 2.5 days, team productivity up 75%, 100% compliance checks",
+      "roi_metrics": [
+        "Up to 90% fewer manual verifications",
+        "5 to 2.5 days report time",
+        "75% productivity increase",
+        "100% compliance checks"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/genpact-case-study-generative-ai/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "32b215d9757c",
+      "company": "CACTUS Communications",
+      "industry": "Media & Entertainment",
+      "business_function": "R&D / Product",
+      "use_case": "Around 20 generative AI features across Paperpal, R Discovery and Editage (research assistant, ChatPDF, alt-text tools) built on Claude in Amazon Bedrock",
+      "ai_technology": "Amazon Bedrock (Anthropic Claude) with Guardrails and prompt caching",
+      "roi_outcome": "Idea-to-prototype cycle 65% faster, daily active users up 40%, token costs cut 5-10% via prompt caching",
+      "roi_metrics": [
+        "65% faster idea-to-prototype",
+        "40% more daily active users",
+        "5-10% lower token costs"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/cactus-case-study/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "33d3ae9fb34d",
+      "company": "Rexera",
+      "industry": "Real Estate",
+      "business_function": "Supply Chain & Operations",
+      "use_case": "Multi-model AI agents and RAG automating residential real-estate closing workflows: document processing, HOA record review and HOA calls",
+      "ai_technology": "Amazon Bedrock (Meta Llama, Anthropic Claude)",
+      "roi_outcome": "Manual document review workloads cut 99%, about 4 hours saved per transaction, customer operating costs down 25%, 5M pages processed monthly at >95% accuracy",
+      "roi_metrics": [
+        "99% less manual document review",
+        "4 hours saved per transaction",
+        "25% lower customer operating costs",
+        "80% less manual review time (RAG tool)",
+        ">95% accuracy",
+        "5M pages/month"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/bedrock-rexera/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "fa3c456013ef",
+      "company": "StarLink",
+      "industry": "Technology & Software",
+      "business_function": "Procurement",
+      "use_case": "Agentic AI automating the purchase-order lifecycle: email intake, ERP validation, quote and PO document comparison, and AP execution",
+      "ai_technology": "IBM watsonx Orchestrate and IBM Bob",
+      "roi_outcome": "Comparison of internal documents, partner POs and vendor quotes cut from 30 minutes to 3 minutes; agent implementation time cut from two weeks to two days",
+      "roi_metrics": [
+        "90% faster document comparison (30 to 3 min)",
+        "85% faster agent implementation (2 weeks to 2 days)"
+      ],
+      "sources": [
+        {
+          "source_org": "IBM",
+          "source_url": "https://mea.newsroom.ibm.com/starlink-leverages-ibm-bob-and-watsonx-orchestrate",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "513b995b44b3",
+      "company": "A2go",
+      "industry": "Logistics & Supply Chain",
+      "business_function": "Supply Chain & Operations",
+      "use_case": "Agentic AI apps for price optimization, demand forecasting and inventory allocation across 60,000+ SKUs for a beef-producer client, delivered on Databricks Apps",
+      "ai_technology": "Databricks Apps, Unity Catalog, agentic AI",
+      "roi_outcome": "AI application delivery time cut 50%; regional demand and pricing forecasts reduced from 28 hours to under 1 hour",
+      "roi_metrics": [
+        "50% faster AI app delivery",
+        "93% faster forecast cycles (28 hrs to <1 hr)"
+      ],
+      "sources": [
+        {
+          "source_org": "Databricks",
+          "source_url": "https://www.databricks.com/customers/a2go/databricks-apps",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "2ea6266a4711",
+      "company": "AddAI",
+      "industry": "Technology & Software",
+      "business_function": "Customer Service",
+      "use_case": "AI customer-service assistants answering customer queries more accurately",
+      "ai_technology": "IBM watsonx.ai",
+      "roi_outcome": "Unanswered customer queries cut 50% with 85% accuracy on AI-generated answers",
+      "roi_metrics": [
+        "50% fewer unanswered queries",
+        "85% answer accuracy"
+      ],
+      "sources": [
+        {
+          "source_org": "IBM",
+          "source_url": "https://www.ibm.com/products/watsonx-ai",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "871ffe21d915",
+      "company": "Deutsche Telekom",
+      "industry": "Telecom",
+      "business_function": "Network Operations",
+      "use_case": "MINDR multi-agent system on Gemini for autonomous, self-healing network event management across multiple network domains",
+      "ai_technology": "Gemini multi-agent system on Google Cloud",
+      "roi_outcome": "Event management times reduced by more than 95%",
+      "roi_metrics": [
+        ">95% faster event management"
+      ],
+      "sources": [
+        {
+          "source_org": "Google Cloud",
+          "source_url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-2026-wrap-up",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "8a8e8e8a59a1",
+      "company": "Italgas",
+      "industry": "Energy & Utilities",
+      "business_function": "Customer Service",
+      "use_case": "Conversational voice agent replacing the IVR phone tree for ~120,000 monthly calls, booking appointments and quotations via CRM (built with Cluster Reply)",
+      "ai_technology": "Real-time GPT voice model on Databricks (AI Gateway, Mosaic AI, MCP)",
+      "roi_outcome": "In beta, calls dropped during navigation fell about 50% and automated resolution rose roughly 40-44%; full rollout still pending",
+      "roi_metrics": [
+        "~50% fewer dropped calls",
+        "40-44% more automated resolution (beta)"
+      ],
+      "sources": [
+        {
+          "source_org": "Databricks",
+          "source_url": "https://www.databricks.com/dataaisummit/session/how-agentify-contact-center-enterprise-scale",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "2b12b307c9df",
+      "company": "Wipro",
+      "industry": "Professional Services",
+      "business_function": "IT & Engineering / Software Development",
+      "use_case": "SAP Joule for Consultants assisting SAP implementation consultants and developers",
+      "ai_technology": "SAP Joule for Consultants",
+      "roi_outcome": "40% reduction in development effort and 25% less software rework",
+      "roi_metrics": [
+        "40% less development effort",
+        "25% less software rework"
+      ],
+      "sources": [
+        {
+          "source_org": "SAP",
+          "source_url": "https://news.sap.com/2026/10/ai-release-highlights-q3-2026/",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-06",
+      "has_hard_numbers": true,
+      "confidence": "high"
     }
   ]
 }
