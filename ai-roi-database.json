@@ -11885,6 +11885,284 @@
       "date_added": "2026-12-06",
       "has_hard_numbers": true,
       "confidence": "high"
+    },
+    {
+      "id": "a3c173531389",
+      "company": "StubHub",
+      "industry": "Media & Entertainment",
+      "business_function": "Customer Service",
+      "use_case": "Claude-powered RAG virtual assistant answering ticket buyers' order, event and policy questions 24/7",
+      "ai_technology": "LLM assistant (Claude, RAG)",
+      "roi_outcome": "Customer wait times dropped from over 20 minutes to near-instant and customer service operating costs fell by over 30%",
+      "roi_metrics": [
+        "30%+ customer service cost reduction",
+        "wait time 20+ min to near-instant"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/stubhub",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "8f17f385376b",
+      "company": "Assembled",
+      "industry": "Technology & Software",
+      "business_function": "Customer Service",
+      "use_case": "Assembled Assist omnichannel AI agent and copilot for ticket triage, routing and response generation",
+      "ai_technology": "LLM agent (Claude 3.5 Sonnet, Claude 3 Haiku)",
+      "roi_outcome": "Automated over 50% of cases at 90%+ CSAT, cut escalations by over 50%, raised cases solved per hour by 30%+ and CSAT by 20%",
+      "roi_metrics": [
+        "50%+ cases automated",
+        "50%+ fewer escalations",
+        "30%+ more cases solved per hour",
+        "20% CSAT increase"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/assembled",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "dedda799546d",
+      "company": "Kodif",
+      "industry": "Technology & Software",
+      "business_function": "Customer Service",
+      "use_case": "Autonomous support agents handling refunds, cancellations and ticket resolution for e-commerce and crypto brands",
+      "ai_technology": "LLM agent (Claude 3.5 Sonnet on Amazon Bedrock)",
+      "roi_outcome": "Automates 90% of Trust Wallet's crypto support, 75% of Halo Collar's tickets and 65-75% of Dollar Shave Club's tickets",
+      "roi_metrics": [
+        "90% automation (Trust Wallet)",
+        "75% tickets automated (Halo Collar)",
+        "65-75% tickets automated (Dollar Shave Club)"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/kodif",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "fd4ff3add2ff",
+      "company": "Quantium",
+      "industry": "Professional Services",
+      "business_function": "Knowledge Management",
+      "use_case": "Company-wide Claude Enterprise rollout for proposal/bid writing, training content creation and coding",
+      "ai_technology": "Claude Enterprise",
+      "roi_outcome": "Proposal and bid work time cut by up to 90%, leadership training development halved from 64 to 32 days, 89% of staff use AI daily",
+      "roi_metrics": [
+        "up to 90% less proposal time",
+        "64 to 32 days training development",
+        "89% daily AI use"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/quantium",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "89eb9571e223",
+      "company": "Cox Communications",
+      "industry": "Telecom",
+      "business_function": "Marketing",
+      "use_case": "Claude-based B2B marketing and sales automation (campaign generation, sales prep, lead validation) built with Accenture",
+      "ai_technology": "LLM agents (Claude via Amazon Bedrock)",
+      "roi_outcome": "7x ROI on first year of AI investment; 55% faster speed to market, 40% higher campaign efficiency, lead validation cost cut 86% with accuracy up from 18% to 97%",
+      "roi_metrics": [
+        "7x first-year ROI",
+        "55% faster speed to market",
+        "40% higher campaign efficiency",
+        "86% lower lead validation cost",
+        "lead accuracy 18% to 97%"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/cox-and-accenture",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "a1b0896ddd58",
+      "company": "Section",
+      "industry": "Professional Services",
+      "business_function": "Knowledge Management",
+      "use_case": "Team-wide Claude use for voice-of-customer analysis, lecture deck creation and strategy feedback",
+      "ai_technology": "Claude for Teams / Projects",
+      "roi_outcome": "82% of team uses Claude and half the team reports at least 10% productivity gains; company estimates $150-200K/year saved (1-2 headcount) on ~$20K spend",
+      "roi_metrics": [
+        "82% team adoption",
+        "50% of team 10%+ productivity gain",
+        "$150-200K est. annual savings"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/section",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "7e866d3d91db",
+      "company": "Pelanor",
+      "industry": "Technology & Software",
+      "business_function": "R&D / Product",
+      "use_case": "Claude-powered natural-language cloud cost analysis and anomaly reporting inside FinOps product",
+      "ai_technology": "LLM (Claude Opus)",
+      "roi_outcome": "Grew 10x from 5 to 50 customers in six months, with 40-50% of new business driven by Claude-powered features",
+      "roi_metrics": [
+        "10x customer growth in 6 months",
+        "40-50% of new business from AI features"
+      ],
+      "sources": [
+        {
+          "source_org": "Anthropic",
+          "source_url": "https://claude.com/customers/pelanor",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "919988deb1bb",
+      "company": "Amazon Payments",
+      "industry": "Financial Services",
+      "business_function": "Customer Service",
+      "use_case": "Payments Domain Agent answering refund, gift card, installment and card-servicing questions in Alexa for Shopping",
+      "ai_technology": "AI agent (Amazon Bedrock)",
+      "roi_outcome": "Handled 5M+ interactions for 3M+ US customers in Q3 2026 and improved satisfaction on refund questions by 50%+",
+      "roi_metrics": [
+        "5M+ interactions in Q3 2026",
+        "3M+ unique customers",
+        "50%+ CSAT improvement on refund questions"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/amazon-payments-bedrock/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "05ff84f5bc7f",
+      "company": "BCU",
+      "industry": "Financial Services",
+      "business_function": "Customer Service",
+      "use_case": "Freeda member-facing Agentforce assistant answering questions, opening cases and capturing leads",
+      "ai_technology": "Agentforce AI agent",
+      "roi_outcome": "82% customer resolution rate, 15% fewer escalations and 27% faster handle time on escalated cases, with 97% engagement",
+      "roi_metrics": [
+        "82% resolution rate",
+        "15% fewer escalations",
+        "27% faster handle time",
+        "97% engagement rate"
+      ],
+      "sources": [
+        {
+          "source_org": "Salesforce",
+          "source_url": "https://www.salesforce.com/customer-stories/bcu/",
+          "source_type": "saas",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "59d69c9770bd",
+      "company": "Mantel",
+      "industry": "Professional Services",
+      "business_function": "Knowledge Management",
+      "use_case": "Gemini Enterprise and NotebookLM for summaries, customer briefs, research papers and SOW drafting",
+      "ai_technology": "Gemini Enterprise, NotebookLM",
+      "roi_outcome": "50-60% less manual work on customer briefs and summaries; 30-page research paper cut from five months to two; SOW agent cut manual work 20-75% in trial",
+      "roi_metrics": [
+        "50-60% less manual work on briefs",
+        "research paper 5 months to 2",
+        "20-75% less SOW work (trial)"
+      ],
+      "sources": [
+        {
+          "source_org": "Google Cloud",
+          "source_url": "https://cloud.google.com/customers/mantel",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "73653333f6e4",
+      "company": "MIXI",
+      "industry": "Media & Entertainment",
+      "business_function": "Knowledge Management",
+      "use_case": "Company-wide ChatGPT Enterprise with custom GPTs for ad planning and investment screening",
+      "ai_technology": "ChatGPT Enterprise, custom GPTs",
+      "roi_outcome": "Investment division workloads cut by over 70% (evaluations from 1-2 hours to 5-10 minutes); some projects cut work hours 90%+; ~28 hours/month saved in ad planning; 80%+ weekly active use",
+      "roi_metrics": [
+        "70%+ workload reduction (investment division)",
+        "90%+ fewer work hours on some projects",
+        "28 hours/month saved",
+        "80%+ weekly active users"
+      ],
+      "sources": [
+        {
+          "source_org": "OpenAI",
+          "source_url": "https://openai.com/index/mixi",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-08",
+      "has_hard_numbers": true,
+      "confidence": "high"
     }
   ]
 }
