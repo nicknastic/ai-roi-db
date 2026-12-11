@@ -12163,6 +12163,276 @@
       "date_added": "2026-12-08",
       "has_hard_numbers": true,
       "confidence": "high"
+    },
+    {
+      "id": "9659bdcd6750",
+      "company": "Berenberg",
+      "industry": "Financial Services",
+      "business_function": "Sales",
+      "use_case": "Vertex AI/Gemini-built assistants generating the daily client 'Morning Mail' market briefing and aggregating broker research for portfolio managers",
+      "ai_technology": "LLM assistant (Gemini on Vertex AI, NotebookLM, Gemini Enterprise)",
+      "roi_outcome": "Morning briefings produced 85-90% faster with human review, freeing about an hour per day per salesperson for client calls; bankwide Gemini Enterprise rollout starting 2026",
+      "roi_metrics": [
+        "85-90% faster content generation",
+        "~1 hour per day per salesperson freed"
+      ],
+      "sources": [
+        {
+          "source_org": "Google Cloud",
+          "source_url": "https://cloud.google.com/customers/berenberg",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "1b2bfdf84adf",
+      "company": "Fletcher Building (FletcherTech)",
+      "industry": "Construction",
+      "business_function": "Knowledge Management",
+      "use_case": "Gemini Enterprise assistant connected to Jira, ServiceNow and SharePoint answering employee questions and powering custom agents",
+      "ai_technology": "Enterprise AI assistant / agents (Gemini Enterprise, Vertex AI Agent Builder)",
+      "roi_outcome": "Over a three-month trial delivered 31,778 answers to 222 employees, saving more than 2,500 work hours; live on core data in three weeks",
+      "roi_metrics": [
+        "2,500+ hours saved in 3 months",
+        "31,778 answers",
+        "222 users",
+        "live in 3 weeks"
+      ],
+      "sources": [
+        {
+          "source_org": "Google Cloud",
+          "source_url": "https://cloud.google.com/customers/fletchertech",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "8c7d486d5af5",
+      "company": "VELLOWS",
+      "industry": "Professional Services",
+      "business_function": "Sales",
+      "use_case": "ADK-built multi-agent system (orchestrator plus 24 sub-agents) drafting consultancy project proposals from a curated knowledge base",
+      "ai_technology": "Multi-agent system (Gemini Enterprise, Agent Development Kit)",
+      "roi_outcome": "Proposal creation 14x faster; proposals previously took about two days of unbillable time; standardized document search and email drafting for 40+ consultants",
+      "roi_metrics": [
+        "14x faster proposal creation",
+        "~2 days per proposal previously",
+        "40+ consultants"
+      ],
+      "sources": [
+        {
+          "source_org": "Google Cloud",
+          "source_url": "https://cloud.google.com/customers/vellows",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "77e62f588357",
+      "company": "Huge",
+      "industry": "Professional Services",
+      "business_function": "Sales",
+      "use_case": "Gemini agents automating new-business intake vetting: researching prospect companies, competitors, market position and financials",
+      "ai_technology": "AI agents (Gemini, Gemini Enterprise agent builder, Veo 3)",
+      "roi_outcome": "New business intake processing reduced from days to minutes; automated asset/video creation expanded client services",
+      "roi_metrics": [
+        "intake from days to minutes"
+      ],
+      "sources": [
+        {
+          "source_org": "Google Cloud",
+          "source_url": "https://cloud.google.com/customers/huge",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": false,
+      "confidence": "high"
+    },
+    {
+      "id": "c965352e60b1",
+      "company": "BPC",
+      "industry": "Financial Services",
+      "business_function": "Customer Service",
+      "use_case": "Generative AI RAG chatbot assisting customer service agents (also resold to BPC's payments clients), plus Amazon Q Developer coding pilot",
+      "ai_technology": "LLM chatbot with RAG (Amazon Bedrock, Claude 3 Haiku); Amazon Q Developer",
+      "roi_outcome": "Chatbot costs cut 66% versus other models; Q Developer pilot generated 4,000+ lines of code with 46% acceptance rate (vs 30% for prior tool)",
+      "roi_metrics": [
+        "66% reduction in chatbot costs",
+        "4,000+ lines of code generated",
+        "46% acceptance rate"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/bpc/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "7e43c7802b22",
+      "company": "Ubidy",
+      "industry": "Professional Services",
+      "business_function": "Human Resources",
+      "use_case": "LLM pipeline matching CVs to job descriptions and ranking candidates by fit for recruiters",
+      "ai_technology": "LLM (Amazon Bedrock, Meta Llama 2 70B)",
+      "roi_outcome": "Initial results show 95% reduction in time required to evaluate CVs, with AI responses in about 10 seconds",
+      "roi_metrics": [
+        "95% reduction in CV review time",
+        "10-second response time"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/ubidy-case-study/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "fe5c84a20f43",
+      "company": "Kytes",
+      "industry": "Education",
+      "business_function": "R&D / Product",
+      "use_case": "Generative AI learning features ('Talk to My Book' chat, summarization, MCQ generator, QuizMe assessor) in a content-sharing/e-learning platform",
+      "ai_technology": "LLM (Amazon Bedrock, Anthropic Claude 3 Sonnet, Amazon Titan Embeddings)",
+      "roi_outcome": "Platform adoption increased an estimated 40-50%; generative AI features developed 60% faster and with 70% less DevOps resources than alternatives tested",
+      "roi_metrics": [
+        "40-50% increase in platform adoption (estimated)",
+        "60% faster feature development",
+        "70% fewer DevOps resources"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/kytes/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "c5259280e117",
+      "company": "BlueOceanAI",
+      "industry": "Technology & Software",
+      "business_function": "Marketing",
+      "use_case": "'Spark' multi-agent framework answering marketers' natural-language questions on brand positioning, competitors and campaign strategy",
+      "ai_technology": "Multi-agent system (Amazon Bedrock, Claude 3.7 Sonnet, Claude 3.5 Sonnet, Claude 3 Haiku)",
+      "roi_outcome": "Customers complete tasks in 2 hours that took about 5 days (97% operational improvement), cut marketing analytics costs 66-96% and see 4x faster payback; BlueOcean's own opex down 21%",
+      "roi_metrics": [
+        "97% operational improvement",
+        "66-96% lower marketing analytics costs",
+        "4x faster payback",
+        "21% lower operating expenses"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/blueoceanai-bedrock/",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "2c697a9935da",
+      "company": "National Australia Bank (NAB)",
+      "industry": "Financial Services",
+      "business_function": "Customer Service",
+      "use_case": "inGenious.ai generative AI chatbot rewriting and contextualizing customer queries before routing to NLP workflows",
+      "ai_technology": "LLM chatbot with RAG (inGenious.ai on Amazon Bedrock, Amazon Nova Micro)",
+      "roi_outcome": "87% decrease in 'I don't know' responses, about 10,000 more queries answered correctly on first attempt, NPS up 14 points",
+      "roi_metrics": [
+        "87% decrease in 'I don't know' responses",
+        "~10,000 more queries answered first time",
+        "+14 NPS points"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/ingenious-ai-nova-case-study",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "728bb2076969",
+      "company": "Latitude Financial Services",
+      "industry": "Financial Services",
+      "business_function": "Customer Service",
+      "use_case": "inGenious.ai generative AI chatbot handling customer queries and summarizing conversations for agent handover",
+      "ai_technology": "LLM chatbot (inGenious.ai on Amazon Bedrock, Amazon Nova Micro)",
+      "roi_outcome": "Agent handover rates down 24% and support ticket volume down 33%",
+      "roi_metrics": [
+        "24% fewer agent handovers",
+        "33% lower support ticket volume"
+      ],
+      "sources": [
+        {
+          "source_org": "AWS",
+          "source_url": "https://aws.amazon.com/solutions/case-studies/ingenious-ai-nova-case-study",
+          "source_type": "foundry",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
+    },
+    {
+      "id": "70e9e23834ac",
+      "company": "CyberAgent",
+      "industry": "Media & Entertainment",
+      "business_function": "Knowledge Management",
+      "use_case": "Company-wide ChatGPT Enterprise for research, drafting and organizing, plus Codex for code review, documentation and specs",
+      "ai_technology": "LLM assistant and coding agent (ChatGPT Enterprise, Codex)",
+      "roi_outcome": "Reached 93% monthly active usage of ChatGPT Enterprise; Codex-assisted game WormEscape reached soft launch after about one month of development",
+      "roi_metrics": [
+        "93% monthly active usage"
+      ],
+      "sources": [
+        {
+          "source_org": "OpenAI",
+          "source_url": "https://openai.com/index/cyberagent",
+          "source_type": "frontier-lab",
+          "source_tier": "primary"
+        }
+      ],
+      "date_added": "2026-12-11",
+      "has_hard_numbers": true,
+      "confidence": "high"
     }
   ]
 }
